@@ -10,9 +10,8 @@ Engenheiro de Software Mobile e Backend com atuação em Android Nativo (Kotlin/
 ### 💼 Languages and Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=kotlin,java,flutter,spring,go,nodejs,py,aws,docker,mysql,postgres,mongodb,githubactions,nextjs,firebase" />
+  <img src="https://skillicons.dev/icons?i=kotlin,java,flutter,spring,go,nodejs,py,aws,docker,mysql,postgres,firebase," />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
   <img src="https://img.shields.io/badge/AI_Agents-black?style=for-the-badge&logo=openai&logoColor=white" />
 </p>
